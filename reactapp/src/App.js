@@ -1,5 +1,5 @@
 import React from "react";
-import CounterLifeCycle from "./components/CounterLifeCycle";
+import CounterLifeCycle from "./Components/CounterLifeCycle";
 
 function App() {
   return (
